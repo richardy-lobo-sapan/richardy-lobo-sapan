@@ -14,7 +14,7 @@
 
 ## 🚀 About Me
 
-- 🌏 **AI Engineer at PLN Icon Plus (ICON+)** based in Jakarta, Indonesia — working on production AI and retrieval (RAG) systems for an enterprise platform
+- 🌏 **AI Engineer at PLN Icon Plus (ICON+)** based in Jakarta, Indonesia — shipping an Indonesian-language RAG chatbot and an AI grading backend for a national learning platform, and owning a production AI service end to end (CI/CD, Kubernetes, vLLM behind a LiteLLM gateway)
 - 🧠 Building systems at the intersection of **LLMs, RAG pipelines, and production APIs** — fintech and real-world analytics
 - 📊 Also go deep on **credit risk modeling** and applied ML in finance
 - 🗣️ **NLP research contributor** at [SEACROWD](https://seacrowd.github.io/), building open-source resources for Southeast Asian languages
@@ -35,6 +35,9 @@
 ![Gemini API](https://img.shields.io/badge/Gemini%20API-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
 ![Llama 3.1](https://img.shields.io/badge/Llama%203.1-0467DF?style=for-the-badge&logo=meta&logoColor=white)
 ![Qwen](https://img.shields.io/badge/Qwen-611FEA?style=for-the-badge)
+![vLLM](https://img.shields.io/badge/vLLM-30A2FF?style=for-the-badge)
+![SGLang](https://img.shields.io/badge/SGLang-F5A623?style=for-the-badge)
+![LiteLLM](https://img.shields.io/badge/LiteLLM-0F172A?style=for-the-badge)
 ![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6F00?style=for-the-badge)
 ![Ragas](https://img.shields.io/badge/Ragas-4C6EF5?style=for-the-badge)
 ![Langfuse](https://img.shields.io/badge/Langfuse-000000?style=for-the-badge)
@@ -65,6 +68,8 @@
 
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![GitLab CI](https://img.shields.io/badge/GitLab%20CI-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)
 ![Railway](https://img.shields.io/badge/Railway-0B0D0E?style=for-the-badge&logo=railway&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 ![CI/CD](https://img.shields.io/badge/CI%2FCD-2088FF?style=for-the-badge)
@@ -99,12 +104,12 @@ Contributed to dataset construction for Southeast Asian vision-language research
 
 | Project | Description | Stack | Links |
 |---|---|---|---|
-| [RAG Evaluation & Optimization System](https://github.com/richardy-lobo-sapan/rag-evaluation-system) | Automated Ragas evaluation harness with an LLM-as-judge layer and a CI/CD quality gate, applied end-to-end to my DocChat and LLM API Production RAG systems with live GitHub Actions gates | Ragas · LangChain · ChromaDB · Groq · GitHub Actions | — |
-| [Credit Risk Decision Engine](https://github.com/richardy-lobo-sapan/credit-risk-engine) | End-to-end credit risk system on 307K applicants — PD modeling, SHAP explainability, expected loss, portfolio analytics, stress testing, drift monitoring | LightGBM · WOE/IV · SHAP · Streamlit | — |
+| [RAG Evaluation & Optimization System](https://github.com/richardy-lobo-sapan/rag-evaluation-system) | Automated Ragas harness scoring 7 pipeline configs on 4 metrics, with an LLM-as-judge layer and GitHub Actions quality gates on 2 live RAG systems; traced a metric gap to a stale duplicated vector index | Ragas · LangChain · ChromaDB · Groq · GitHub Actions | — |
+| [Credit Risk Decision Engine](https://github.com/richardy-lobo-sapan/credit-risk-engine) | End-to-end credit risk system on 307K applicants — PD modeling (AUC 0.76), SHAP explainability, expected loss, stress testing, drift monitoring; caught a 5x PD calibration error AUC alone missed | LightGBM · WOE/IV · SHAP · Streamlit | — |
 | [Document Intelligence RAG System](https://github.com/richardy-lobo-sapan/doc-intel-rag) | Citation-grounded RAG over PDFs, DOCX, PPTX, XLSX, and CSVs — every answer traces to an exact page, slide, or row | FastAPI · Postgres · pgvector · Groq · Langfuse | — |
-| [Resilient Document Extraction Engine](https://github.com/richardy-lobo-sapan/doc-extraction) | VLM pipeline extracting structured data from receipts, with a primary/fallback model chain and self-healing schema validation | Groq · Llama Vision · GPT-4o · OpenCV · Pydantic | — |
-| [text2sql-finetune](https://github.com/richardy-lobo-sapan/text2sql-finetune) | QLoRA fine-tune of a sub-3B model for fintech text-to-SQL, evaluated on live SQL execution accuracy | Qwen2.5-Coder · QLoRA · Unsloth | — |
-| [HR Attrition Analytics](https://github.com/richardy-lobo-sapan/hr-attrition-analytics) | EDA, hypothesis testing, classification, regression, and clustering on employee attrition data | XGBoost · Random Forest · Scikit-learn | — |
+| [Resilient Document Extraction Engine](https://github.com/richardy-lobo-sapan/doc-extraction) | VLM pipeline extracting structured data from receipts, with a primary/fallback model chain and self-healing schema validation; an OpenCV crop step recovered 22% accuracy lost to downscaling | Groq · Llama Vision · GPT-4o · OpenCV · Pydantic | — |
+| [text2sql-finetune](https://github.com/richardy-lobo-sapan/text2sql-finetune) | QLoRA fine-tune of Qwen2.5-Coder-1.5B on a free T4 GPU for fintech text-to-SQL, evaluated on live SQL execution accuracy | Qwen2.5-Coder · QLoRA · Unsloth | — |
+| [HR Attrition Analytics](https://github.com/richardy-lobo-sapan/hr-attrition-analytics) | EDA, hypothesis testing, classification, regression, and clustering on employee attrition data — XGBoost ROC-AUC 0.961 | XGBoost · Random Forest · Scikit-learn | — |
 | [Fintech LLM Analyst](https://github.com/richardy-lobo-sapan/fintech-llm-analyst) | Natural language → SQL → BigQuery. Ask questions about 100K+ Olist e-commerce orders in plain English | LangChain · Groq · BigQuery · Streamlit | [Live App](https://fintech-llm-analyst-ciezta6xfgfy9mqdma8jd6.streamlit.app) |
 | [LLM API Production](https://github.com/richardy-lobo-sapan/llm-api-production) | Production RAG API with observability tracing, persistent chat history, and CI/CD deployment | FastAPI · LangChain · Gemini · ChromaDB · Langfuse · Supabase · Railway | [Live API](https://llm-api-production-production.up.railway.app/docs) |
 | [AI Agent with Tools](https://github.com/richardy-lobo-sapan/ai-agent-tools) | ReAct AI agent that chains web search, math, and date tools to answer multi-step questions | LangChain · LangGraph · Gemini · Tavily · Streamlit | [Live Demo](https://ai-agent-tools-cwd7wrxjhyntnbicdccsri.streamlit.app) |
